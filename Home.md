@@ -3,5 +3,5 @@
 This wiki will contain all information about the operating system that you need.
 
 # Content List
-* [FAQ](#)
-* [Installation](#)
+* [FAQ](https://github.com/MoltenCoreDev/noOS/wiki/FAQ)
+* [Installation](https://github.com/MoltenCoreDev/noOS/wiki/Installation)
