@@ -17,3 +17,8 @@
 - Click Add.
 - Now, select the `boot.img` file that you renamed 3 steps ago, and click Open at the bottom of the window.
 - Once you do that, press Ok to close the popup window.
+
+
+## With QEMU (for the nerds and computer people):
+- Get QEMU (qemu-system-x86_64) from the [QEMU downloads page](https://www.qemu.org/download/), or with your package manager on Linux.
+- Run build/boot_sect.bin with QEMU (`qemu-system-x86_64 build/boot_sect.bin`), or however you wish to run it.
